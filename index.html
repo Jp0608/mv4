@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MV4 Energia Solar · Amazonas</title>
+  <meta name="description" content="MV4 Energia Solar, no Amazonas: a energia que move o futuro está aqui. Energia solar, manutenção e lavagem de placas. Peça seu orçamento sem compromisso pelo WhatsApp.">
+  <meta name="theme-color" content="#07130d">
+  <link rel="icon" href="/marca.svg" type="image/svg+xml">
+  <!-- primeira pintura: o fundo escuro do site e da abertura já no <head>, e a folha do site em <link> (segura a pintura
+       até chegar), nunca pelo JS. A abertura só cobre a
+       página com o JS no ar (classe .js); se ele não subir em 4 s, a trava cai e a página aparece inteira. -->
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduzido');
+      if (matchMedia('(hover: none)').matches) d.classList.add('toque');
+      setTimeout(function () { if (!window.__patchVivo) { d.classList.remove('js'); d.classList.add('assentou'); } }, 4000);
+    })();
+  </script>
+  <style>
+    html { background: #07130d; color: #ebfff1; }
+    body { margin: 0; }
+    html:not(.assentou) *, html:not(.assentou) *::before, html:not(.assentou) *::after { transition: none !important; }
+    .carregando { display: none; }
+    .js .carregando { display: grid; position: fixed; inset: 0; z-index: 300; place-items: center; background: #07130d; }
+  </style>
+  <link rel="stylesheet" href="/src/styles/site.css">
+</head>
+<body>
+  <a class="pular" href="#frases">Pular para o conteúdo</a>
+
+  <!-- @secao icones -->
+
+  <!-- @secao carregando -->
+
+  <!-- @secao topo -->
+
+  <main>
+    <!-- @secao hero -->
+
+    <!-- @secao numeros -->
+
+    <!-- @secao susto -->
+
+    <!-- @secao consertos -->
+
+    <!-- @secao servicos -->
+
+    <!-- @secao orcamento -->
+  </main>
+
+  <!-- @secao rodape -->
+
+  <!-- @secao zapbar -->
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
